@@ -120,11 +120,11 @@ Multi-admin support
 
 👨‍💻 Authors
 
-Mohammad Rehan
-P Pratik Kumar
-U Rohit Sai
-Sai Akhil K
-B Bharath Reddy
-Rishi Vardhan
+Mohammad Rehan,
+P Pratik Kumar,
+U Rohit Sai,
+Sai Akhil K,
+B Bharath Reddy,
+Rishi Vardhan.
 
-1st Year B.Tech — KLH University
+1st Year B.Tech Students — KLH University
